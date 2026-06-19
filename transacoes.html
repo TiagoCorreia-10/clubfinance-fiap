@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transações - ClubFinance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-white min-h-screen">
+
+  <header class="border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-emerald-400">ClubFinance</h1>
+
+      <nav class="flex gap-6">
+        <a href="dashboard.html" class="text-slate-400 hover:text-white">Dashboard</a>
+        <a href="transacoes.html" class="text-white">Transações</a>
+        <a href="index.html" class="text-slate-400 hover:text-white">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-10">
+    <div class="flex justify-between items-center mb-8">
+      <div>
+        <h2 class="text-4xl font-bold">Transações</h2>
+        <p class="text-slate-400 mt-2">Controle de receitas e despesas do clube</p>
+      </div>
+
+      <button class="bg-emerald-500 text-slate-950 font-bold px-5 py-3 rounded-xl">
+        Nova transação
+      </button>
+    </div>
+
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+      <table class="w-full text-left">
+        <thead class="bg-slate-800 text-slate-300">
+          <tr>
+            <th class="p-4">Descrição</th>
+            <th class="p-4">Categoria</th>
+            <th class="p-4">Data</th>
+            <th class="p-4">Valor</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr class="border-t border-slate-800">
+            <td class="p-4">Patrocínio Master</td>
+            <td class="p-4">Receita</td>
+            <td class="p-4">10/06/2026</td>
+            <td class="p-4 text-emerald-400">+ R$ 150.000</td>
+          </tr>
+
+          <tr class="border-t border-slate-800">
+            <td class="p-4">Salário dos Jogadores</td>
+            <td class="p-4">Despesa</td>
+            <td class="p-4">12/06/2026</td>
+            <td class="p-4 text-red-400">- R$ 95.000</td>
+          </tr>
+
+          <tr class="border-t border-slate-800">
+            <td class="p-4">Venda de Ingressos</td>
+            <td class="p-4">Receita</td>
+            <td class="p-4">14/06/2026</td>
+            <td class="p-4 text-emerald-400">+ R$ 85.000</td>
+          </tr>
+
+          <tr class="border-t border-slate-800">
+            <td class="p-4">Manutenção do Estádio</td>
+            <td class="p-4">Despesa</td>
+            <td class="p-4">15/06/2026</td>
+            <td class="p-4 text-red-400">- R$ 22.000</td>
+          </tr>
+
+          <tr class="border-t border-slate-800">
+            <td class="p-4">Venda de Camisas</td>
+            <td class="p-4">Receita</td>
+            <td class="p-4">16/06/2026</td>
+            <td class="p-4 text-emerald-400">+ R$ 38.000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+</body>
+</html>
